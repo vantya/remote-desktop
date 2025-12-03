@@ -70,9 +70,3 @@ python .\main.py
 - **Use at your own risk**: This project provides remote control capabilities. Be careful running it on machines with sensitive data or on networks you do not trust.
 
 **Contact / Contribution**
-- If you'd like, I can also:
-  - generate a `requirements.txt` for you,
-  - add basic command-line flags to run headless (no GUI),
-  - or create a simple systemd/Windows service wrapper (platform-specific).
-
-No license specified; add one if you plan to distribute.
